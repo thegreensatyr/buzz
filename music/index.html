@@ -23,11 +23,26 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MusicAlbum",
-  "name": "Satyr Arcana I",
-  "byArtist": { "@type": "MusicGroup", "name": "DJ Green Satyr" },
-  "url": "https://djgreensatyr.bandcamp.com/album/satyr-arcana-i",
-  "image": "https://greensatyr.buzz/satyr-arcana/assets/hero-message.jpg"
+  "@graph": [
+    {
+      "@type": "MusicAlbum",
+      "name": "Satyr Arcana (I)",
+      "byArtist": { "@type": "MusicGroup", "name": "DJ Green Satyr" },
+      "url": "https://djgreensatyr.bandcamp.com/album/satyr-arcana-i",
+      "image": "https://greensatyr.buzz/satyr-arcana/assets/hero-message.jpg",
+      "numTracks": 16,
+      "description": "The first 15 cards (16 tracks) of the Satyr Arcana, an 81-card musical tarot by DJ Green Satyr."
+    },
+    {
+      "@type": "MusicAlbum",
+      "name": "Satyr Arcana - Part 2",
+      "byArtist": { "@type": "MusicGroup", "name": "DJ Green Satyr" },
+      "url": "https://djgreensatyr.bandcamp.com/album/satyr-arcana-part-2",
+      "datePublished": "2026-10-31",
+      "numTracks": 17,
+      "description": "17 tracks and 15 cards, released October 31, 2026. 33 tracks and 30 cards so far of the 81-card Satyr Arcana."
+    }
+  ]
 }
 </script>
 <link rel="stylesheet" href="../styles.css">
@@ -99,6 +114,18 @@
 
 <section style="border-top:1px solid var(--line)">
   <div class="wrap center">
+    <p class="kicker">Out Now</p>
+    <h2>Satyr Arcana Part 2</h2>
+    <p class="lede" style="margin:0 auto">Seventeen tracks, fifteen new cards, one mythology. Released Halloween 2026 on Bandcamp — 33 tracks and 30 cards so far in the 81-card journey.</p>
+    <div class="btn-row" style="justify-content:center">
+      <a class="btn btn-gold" href="https://djgreensatyr.bandcamp.com/album/satyr-arcana-part-2" target="_blank" rel="noopener">▶ Listen &amp; Buy</a>
+      <a class="btn btn-ghost" href="/satyr-arcana/">The Story Behind It →</a>
+    </div>
+  </div>
+</section>
+
+<section style="border-top:1px solid var(--line)">
+  <div class="wrap center">
     <p class="kicker">Watch</p>
     <h2>The Dream Traveler</h2>
     <p class="lede" style="margin:0 auto">The official video for Card I — the song that opens the whole mythology.</p>
@@ -146,7 +173,7 @@
       <a class="card center" href="https://djgreensatyr.bandcamp.com/track/pink-drink" target="_blank" rel="noopener"><img src="assets/alb-pink-drink.jpg" alt="Pink Drink cover art" loading="lazy"><p class="mono" style="font-size:.62rem">Pink Drink</p></a>
       <a class="card center" href="https://djgreensatyr.bandcamp.com/track/butch-bottom-boys-fem-top-men" target="_blank" rel="noopener"><img src="assets/alb-butch.jpg" alt="Butch cover art" loading="lazy"><p class="mono" style="font-size:.62rem">Butch</p></a>
       <a class="card center" href="https://djgreensatyr.bandcamp.com/" target="_blank" rel="noopener"><img src="assets/alb-games-devil.jpg" alt="Games with the Devil cover art" loading="lazy"><p class="mono" style="font-size:.62rem">Games with the Devil</p></a>
-      <a class="card center" href="https://djgreensatyr.bandcamp.com/album/wetzels-green-christmas" target="_blank" rel="noopener"><img src="assets/alb-giftcards.jpg" alt="Gift Cards cover art" loading="lazy"><p class="mono" style="font-size:.62rem">Gift Cards</p></a>
+      <a class="card center" href="https://djgreensatyr.bandcamp.com/album/wetzels-green-christmas" target="_blank" rel="noopener"><img src="assets/alb-wetzels-green-christmas.jpg" alt="Wetzel's Green Christmas cover art" loading="lazy"><p class="mono" style="font-size:.62rem">Wetzel's Green Christmas</p></a>
       <a class="card center" href="https://djgreensatyr.bandcamp.com/track/i-wanna-be-your-pup" target="_blank" rel="noopener"><img src="assets/alb-pup.jpg" alt="Pup cover art" loading="lazy"><p class="mono" style="font-size:.62rem">Pup</p></a>
       <a class="card center" href="https://djgreensatyr.bandcamp.com/track/ass-ca-h-or-grass" target="_blank" rel="noopener"><img src="assets/alb-ass-cash.jpg" alt="Ass &amp; Cash cover art" loading="lazy"><p class="mono" style="font-size:.62rem">Ass &amp; Cash</p></a>
       <a class="card center" href="https://djgreensatyr.bandcamp.com/track/envy" target="_blank" rel="noopener"><img src="assets/alb-envy.jpg" alt="Envy cover art" loading="lazy"><p class="mono" style="font-size:.62rem">Envy</p></a>
@@ -178,7 +205,7 @@
     <div class="signup">
       <p class="kicker">Join the Circle</p>
       <h2>Never miss a drop</h2>
-      <p class="lede" style="margin:0 auto">Satyr Arcana II is out now. Join the Circle for what's next.</p>
+      <p class="lede" style="margin:0 auto"><a href="https://djgreensatyr.bandcamp.com/album/satyr-arcana-part-2" target="_blank" rel="noopener">Satyr Arcana II is out now</a>. Join the Circle for what's next.</p>
       <form name="circle" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks/">
         <input type="hidden" name="form-name" value="circle">
         <input type="hidden" name="source" value="music_page">
